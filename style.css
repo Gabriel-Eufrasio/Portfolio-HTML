@@ -47,6 +47,9 @@ img {
 }
 h1 {
     display: flex;
+    color:darkred;
+    justify-content: center;
+    flex-direction: column;
 }
 
 

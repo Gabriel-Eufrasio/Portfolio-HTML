@@ -1,5 +1,4 @@
 # Portfolio-HTML
 # Estou em busca de emprego e ainda estou aprendendo a mexer em html e css
-![Texto Alternativo](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBrqtMcMgdSvllybYISZTOOS_v7TKt5TIgGnyDf-lcCA&s=10) <strong> <== Esse é meu Portifolio,aproveitando que estou em  busca de emprego criei o meu
-
-<strong/>
+ 
+ <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExMmdyMjN6OG96YmhtZ3JsZHE5czd5cXFsMnZnM2Ftd3h3MWZseXFvNSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/l4Ho77ZnvjRes42CA/giphy.gif" align="right" width="250"/>

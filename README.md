@@ -7,10 +7,10 @@
 
 ## Sobre min
 
-Estou aprendendo a mexer com html e css
+-Estou aprendendo a mexer com html e css
 
-Possuo a intenção de possuir um trabalho para sustentar minha familia
+-Possuo a intenção de possuir um trabalho para sustentar minha familia
 
-Ta achando que e fácil me conhecer assim? chega no meu portifolio para ver como que ele está
+-Tá achando que e fácil me conhecer assim? chega no meu portifolio para ver como que ele está
 </div>
  
